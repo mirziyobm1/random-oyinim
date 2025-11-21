@@ -10,7 +10,7 @@ function rnd(){
     return items[Math.floor(Math.random() * items.length)];
 }
 
-function createExample() {
+function asd() {
     let a = Math.ceil(Math.random() * 100);
     let b = Math.ceil(Math.random() * 100);
     let c = rnd();
@@ -23,10 +23,10 @@ function createExample() {
     else if (c === '-') rs = a - b;
 }
 
-createExample();
+asd();
 
 plus.addEventListener('click', () => {
-    createExample();
+    asd();
 });
 
 check.addEventListener('click', () => {
@@ -36,5 +36,5 @@ check.addEventListener('click', () => {
         alert(`Xato! To'g'ri javob: ${rs}`);
     }
     result.value=""
-    createExample()
+    asd()
 });
